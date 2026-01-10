@@ -1,0 +1,53 @@
+body {
+    /* background: url(pexels-tony-schnagl-5588404.jpg) no-repeat center bottom/cover; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+
+form  {
+    box-shadow:  0 0 0 1000px #2A003F;
+    
+    max-width: 400px;
+    margin: auto;
+    padding: 50px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: #f9f9f923;
+    color: rgb(0, 0, 0);
+}
+
+form input {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form button {
+    padding: 10px;
+    border: none;
+    background: #2A003F;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+form button:hover {
+    background: #874bb8;
+    transform: scale(1.05);
+    transition: all 0.3s ease-in-out;
+}
+
+form a {
+    display: block;
+    margin-top: 10px;
+    color: #000000;
+    text-decoration: none;
+    text-align: center;
+}
